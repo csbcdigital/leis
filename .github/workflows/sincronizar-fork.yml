@@ -1,0 +1,21 @@
+name: Sincronizar com ctresb/leis
+
+# Atualiza este fork com o repositório original todo dia 1º às 04h17 (Brasília).
+# Também pode ser executado manualmente na aba Actions (Run workflow).
+on:
+  schedule:
+    - cron: '17 7 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sincronizar fork com o original
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/merge-upstream" -f branch=main
