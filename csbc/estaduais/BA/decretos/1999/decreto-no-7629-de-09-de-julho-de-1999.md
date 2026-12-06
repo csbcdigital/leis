@@ -2493,9 +2493,7 @@ Nota: A redação atual do inciso II do art. 109 foi dada pelo Decreto nº 15.71
 
 Redação originária, efeitos até 27/11/14:
 
-“II - quando por remessa, na data do recebimento, sendo que, se for omitida a data, a intimação consideradecreto_1999_7629_paf_regulamento
-
-se feita:
+“II - quando por remessa, na data do recebimento, sendo que, se for omitida a data, a intimação considera-se feita:
 
 a) se remetida por via postal, na data em que for devolvido o comprovante de recebimento ao órgão encarregado da intimação;
 
