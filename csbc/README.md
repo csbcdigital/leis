@@ -20,6 +20,24 @@ Os textos têm caráter informativo e não substituem a publicação oficial. Co
 | Camaçari – LC nº 1.875/2023 – Código de Obras e Edificações | `municipais/BA/camacari/leis-complementares/2023/lc-1875-2023-12-15.md` | DOM nº 2290, 4º Caderno (link da SEDUR) | texto original |
 | Camaçari – LC nº 1.876/2023 – Código de Meio Ambiente | `municipais/BA/camacari/leis-complementares/2023/lc-1876-2023-12-15.md` | DOM nº 2324, 2º Caderno (republicação por incorreção) | texto original; tabelas giradas sinalizadas com ⚠️ |
 
+## Coleções municipais (textos originais, não consolidados)
+
+Além dos códigos acima, a pasta traz as normas que cada portal oficial disponibiliza, uma por arquivo, com o texto **como publicado** (sem alterações posteriores). Antes de citar, verifique se a norma foi alterada ou revogada.
+
+| Município | Pasta | Fonte oficial | Quantidade | Observações |
+|---|---|---|---|---|
+| Salvador | `municipais/BA/salvador/leis-ordinarias/` e `leis-complementares/` | Lista de leis da SEDUR (sedur.salvador.ba.gov.br/leis) | 145 leis (1979–2026) | Leis urbanísticas, de licenciamento e de posturas. Quando o PDF é página do DOM, foi recortado só o trecho da lei. |
+| Bahia (estadual) | `estaduais/BA/leis/2013/` | Mesma lista da SEDUR | Lei 12.929/2013 (segurança contra incêndio e pânico) | — |
+| Camaçari | `municipais/BA/camacari/leis-ordinarias/` | SEFAZ Camaçari (tipo-legistacao/leis) | 26 leis tributárias e fiscais (2010–2025) | Inclui REFIS, alterações do CTRM e logradouros. Tabelas de logradouros foram lidas por OCR. |
+| Lauro de Freitas | `municipais/BA/lauro-de-freitas/` | Câmara Municipal, página Legislações e Atos (cmlf.ba.gov.br) | 287 normas (2019–2026) | Leis municipais, LCs, LDO, LOA, PPA e leis de estrutura. Inclui a Lei Orgânica (compilação LeisMunicipais publicada pela Câmara) e as Emendas nº 20/2020 e 21/2021. |
+| Entre Rios | `municipais/BA/entre-rios/` | DOM de Entre Rios (doem.org.br) | 17 leis (ago/2025–ago/2026) | Os diários anteriores não estão mais on-line. |
+
+Campos extras no cabeçalho dessas coleções:
+- `extracao`: indica `OCR` quando o PDF é imagem ou tem fonte corrompida. O texto pode ter erros de leitura (ex.: `§` lido como `8`), por isso confira no PDF antes de citar.
+- `identificacao`: diz como a norma foi localizada no PDF. Quando o número não aparece no texto, o arquivo foi escolhido pela ementa ou pelo título do portal.
+- `divergencia_listagem` / `divergencia_titulo`: o portal indica um número e o PDF traz outro. O arquivo leva o número impresso no PDF.
+- `observacao`: o PDF é edição do Diário Oficial com outras matérias, das quais foi recortado o trecho da norma.
+
 ## Marcações
 - `~~tachado~~`: trecho riscado na fonte (revogado ou com redação substituída). Aparece no Decreto 70.235 e no Código de Lauro de Freitas.
 - `> ⚠️ CSBC:`: aviso inserido pelo escritório (não faz parte da norma), indicando ponto a conferir.
@@ -27,6 +45,15 @@ Os textos têm caráter informativo e não substituem a publicação oficial. Co
 - Tabelas dos anexos foram convertidas em texto corrido: conferir valores e alíquotas no PDF oficial.
 
 - Textos do Diário Oficial de Camaçari (2 colunas) foram lidos coluna por coluna; a numeração de artigos foi conferida e está contínua em todos os códigos.
+
+## Não incluídos (fonte oficial com problema)
+- Salvador, lista da SEDUR:
+  - Lei 9.774/2023: o link aponta para o PDF da Lei 9.958/2026.
+  - Leis 6.650/2005, 6.103/2002, 6.102/2002 e 3.073/1979: digitalização ilegível.
+  - Lei 8.647/2014: o PDF contém um quadro de crédito suplementar, não a lei.
+  - As leis federais da lista não foram incluídas, porque já constam do acervo principal.
+- Lauro de Freitas, Câmara: Lei 1.983/2021 está sem PDF.
+- Lauro de Freitas: Leis 1.945/2021 e 2.040/2022. Os PDFs da Câmara para elas contêm, na verdade, as Leis 1.941/2021 e 2.039/2022.
 
 ## Pendentes (sem fonte oficial on-line localizada)
 - Lauro de Freitas: PDDU (em vigor desde 2008, em revisão), Código de Obras e Código de Posturas.
