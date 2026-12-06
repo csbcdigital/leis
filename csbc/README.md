@@ -13,7 +13,12 @@ Os textos têm caráter informativo e não substituem a publicação oficial. Co
 | Salvador – Lei nº 5.503/1999 – Código de Polícia Administrativa | `municipais/BA/salvador/leis-ordinarias/1999/lei-5503-1999.md` | SEDUR Salvador (texto original do DOM) | **não consolidado**; 43 artigos marcados com ⚠️ por divergirem de versão consolidada |
 | Lauro de Freitas – Lei nº 1.572/2015 – Código Tributário e de Rendas | `municipais/BA/lauro-de-freitas/leis-ordinarias/2015/lei-1572-2015-08-26.md` | SEFAZ Lauro de Freitas (compilação LeisMunicipais publicada pela SEFAZ) | inclui a LC nº 1/2025 (PDF de 17/09/2026) |
 | Camaçari – Lei nº 1.039/2009 – Código Tributário e de Rendas | `municipais/BA/camacari/leis-ordinarias/2009/lei-1039-2009-12-16.md` | SEFAZ Camaçari (PDF consolidado) | até a Lei nº 1.704/2021 |
+| Camaçari – Lei nº 1.878/2023 – altera o Código Tributário (arts. 90, 91, 125 e 278) | `municipais/BA/camacari/leis-ordinarias/2023/lei-1878-2023-12-18.md` | DOM de Camaçari nº 2291, publicado pela SEFAZ | texto original; Anexo Único (logradouros) não transcrito |
 | Camaçari – Lei nº 2.014/2025 – altera o Código Tributário | `municipais/BA/camacari/leis-ordinarias/2025/lei-2014-2025-12-29.md` | DOM de Camaçari, publicado pela SEFAZ | texto original |
+| Camaçari – LC nº 1.873/2023 – Plano Diretor (PDDU-S) | `municipais/BA/camacari/leis-complementares/2023/lc-1873-2023-12-15.md` | DOM nº 2290, 2º Caderno (link da SEDUR) | texto original; mapas em PDF à parte |
+| Camaçari – LC nº 1.874/2023 – Código Urbanístico | `municipais/BA/camacari/leis-complementares/2023/lc-1874-2023-12-15.md` | DOM nº 2290, 3º Caderno (link da SEDUR) | texto original; tabelas giradas sinalizadas com ⚠️ |
+| Camaçari – LC nº 1.875/2023 – Código de Obras e Edificações | `municipais/BA/camacari/leis-complementares/2023/lc-1875-2023-12-15.md` | DOM nº 2290, 4º Caderno (link da SEDUR) | texto original |
+| Camaçari – LC nº 1.876/2023 – Código de Meio Ambiente | `municipais/BA/camacari/leis-complementares/2023/lc-1876-2023-12-15.md` | DOM nº 2324, 2º Caderno (republicação por incorreção) | texto original; tabelas giradas sinalizadas com ⚠️ |
 
 ## Marcações
 - `~~tachado~~`: trecho riscado na fonte (revogado ou com redação substituída). Aparece no Decreto 70.235 e no Código de Lauro de Freitas.
@@ -21,6 +26,9 @@ Os textos têm caráter informativo e não substituem a publicação oficial. Co
 - No RPAF-BA e no Código de Salvador, as redações anteriores aparecem como notas ("Nota:", "Redação original"), como nas fontes.
 - Tabelas dos anexos foram convertidas em texto corrido: conferir valores e alíquotas no PDF oficial.
 
-## Pendentes
-- Camaçari: Lei nº 1.878/2023 (altera o Código Tributário), publicada só em PDF digitalizado do DOM.
-- Códigos de obras e posturas e planos diretores de Lauro de Freitas e Camaçari.
+- Textos do Diário Oficial de Camaçari (2 colunas) foram lidos coluna por coluna; a numeração de artigos foi conferida e está contínua em todos os códigos.
+
+## Pendentes (sem fonte oficial on-line localizada)
+- Lauro de Freitas: PDDU (em vigor desde 2008, em revisão), Código de Obras e Código de Posturas.
+- Camaçari: Código de Polícia Administrativa (posturas).
+- Jurisprudência do TJBA.
